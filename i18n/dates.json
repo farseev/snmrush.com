@@ -1,19 +1,31 @@
 {
 "/ar/": [
-"879e88b6c9",
-"2026-11-08"
+"f722820ab7",
+"2026-12-13"
 ],
 "/ar/blog/": [
-"448aa8a475",
-"2026-11-08"
+"9542cdc879",
+"2026-12-13"
 ],
 "/ar/blog/ai-overviews-and-the-changing-click/": [
 "6b2ccb00da",
 "2026-11-08"
 ],
+"/ar/blog/ai-search-visibility-90-day-plan/": [
+"8b699741eb",
+"2026-12-13"
+],
 "/ar/blog/answer-first-writing-for-ai-citations/": [
 "eb4de24e53",
 "2026-11-08"
+],
+"/ar/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"d57bef027a",
+"2026-12-13"
+],
+"/ar/blog/creator-content-and-ai-visibility/": [
+"dcbdd408f3",
+"2026-12-13"
 ],
 "/ar/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "72c80d3392",
@@ -23,6 +35,10 @@
 "e569982e97",
 "2026-11-08"
 ],
+"/ar/blog/editing-ai-content-for-search/": [
+"c45b67b2fb",
+"2026-12-13"
+],
 "/ar/blog/entity-building-for-brands/": [
 "e190bf81d4",
 "2026-11-08"
@@ -31,13 +47,25 @@
 "a1f528cc78",
 "2026-11-08"
 ],
+"/ar/blog/how-reasoning-models-choose-sources/": [
+"84b7d80a5e",
+"2026-12-13"
+],
 "/ar/blog/llms-txt-what-it-does-and-does-not-do/": [
 "1b696b714d",
 "2026-11-08"
 ],
+"/ar/blog/marketplace-search-optimisation-sea/": [
+"ab6d7ad5d4",
+"2026-12-13"
+],
 "/ar/blog/measuring-ai-visibility/": [
 "80c215f98c",
 "2026-11-08"
+],
+"/ar/blog/search-trends-2027-seo-aeo-geo/": [
+"20689ff4b2",
+"2026-12-13"
 ],
 "/ar/blog/seo-aeo-geo-explained/": [
 "d344622c3b",
@@ -47,21 +75,45 @@
 "cf7025f2d0",
 "2026-11-08"
 ],
+"/ar/blog/trust-signals-ai-answers-repeat/": [
+"18640e1ec9",
+"2026-12-13"
+],
+"/ar/blog/using-chatgpt-for-seo-research/": [
+"a2f95dc6f8",
+"2026-12-13"
+],
+"/ar/blog/when-people-switch-off-ai-overviews/": [
+"6312aacc9b",
+"2026-12-13"
+],
 "/de/": [
-"0e052bb94c",
-"2026-11-08"
+"a955f940af",
+"2026-12-13"
 ],
 "/de/blog/": [
-"42ee132b2b",
-"2026-11-08"
+"9485cbe0b1",
+"2026-12-13"
 ],
 "/de/blog/ai-overviews-and-the-changing-click/": [
 "065aedaa09",
 "2026-11-08"
 ],
+"/de/blog/ai-search-visibility-90-day-plan/": [
+"08058ae38b",
+"2026-12-13"
+],
 "/de/blog/answer-first-writing-for-ai-citations/": [
 "1f8229855b",
 "2026-11-08"
+],
+"/de/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"dc4fe91c0c",
+"2026-12-13"
+],
+"/de/blog/creator-content-and-ai-visibility/": [
+"d1c3f6c942",
+"2026-12-13"
 ],
 "/de/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "7d0ae0e7a7",
@@ -71,6 +123,10 @@
 "2983a4c2ca",
 "2026-11-08"
 ],
+"/de/blog/editing-ai-content-for-search/": [
+"2ff5c16a06",
+"2026-12-13"
+],
 "/de/blog/entity-building-for-brands/": [
 "762bf84e57",
 "2026-11-08"
@@ -79,13 +135,25 @@
 "6f451005c7",
 "2026-11-08"
 ],
+"/de/blog/how-reasoning-models-choose-sources/": [
+"dcab5c64fc",
+"2026-12-13"
+],
 "/de/blog/llms-txt-what-it-does-and-does-not-do/": [
 "042219a20a",
 "2026-11-08"
 ],
+"/de/blog/marketplace-search-optimisation-sea/": [
+"1832d7393e",
+"2026-12-13"
+],
 "/de/blog/measuring-ai-visibility/": [
 "abc15faec6",
 "2026-11-08"
+],
+"/de/blog/search-trends-2027-seo-aeo-geo/": [
+"0ffc7a8660",
+"2026-12-13"
 ],
 "/de/blog/seo-aeo-geo-explained/": [
 "d133d43c28",
@@ -95,21 +163,45 @@
 "0ea27b6d7e",
 "2026-11-08"
 ],
+"/de/blog/trust-signals-ai-answers-repeat/": [
+"c1eea5db3a",
+"2026-12-13"
+],
+"/de/blog/using-chatgpt-for-seo-research/": [
+"a6337ec268",
+"2026-12-13"
+],
+"/de/blog/when-people-switch-off-ai-overviews/": [
+"0ca9ab643b",
+"2026-12-13"
+],
 "/es/": [
-"f54bbb3563",
-"2026-11-08"
+"5330b9b3ad",
+"2026-12-13"
 ],
 "/es/blog/": [
-"54ebb124f2",
-"2026-11-08"
+"c67b5c44ce",
+"2026-12-13"
 ],
 "/es/blog/ai-overviews-and-the-changing-click/": [
 "85bc34d22d",
 "2026-11-08"
 ],
+"/es/blog/ai-search-visibility-90-day-plan/": [
+"84bc481a20",
+"2026-12-13"
+],
 "/es/blog/answer-first-writing-for-ai-citations/": [
 "29ebcb625f",
 "2026-11-08"
+],
+"/es/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"338cb6667a",
+"2026-12-13"
+],
+"/es/blog/creator-content-and-ai-visibility/": [
+"8e30a6e150",
+"2026-12-13"
 ],
 "/es/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "20643bfe9d",
@@ -119,6 +211,10 @@
 "abc1d133ea",
 "2026-11-08"
 ],
+"/es/blog/editing-ai-content-for-search/": [
+"483ade2840",
+"2026-12-13"
+],
 "/es/blog/entity-building-for-brands/": [
 "badc5ce715",
 "2026-11-08"
@@ -127,13 +223,25 @@
 "cd46d4e9d2",
 "2026-11-08"
 ],
+"/es/blog/how-reasoning-models-choose-sources/": [
+"0cae8897f0",
+"2026-12-13"
+],
 "/es/blog/llms-txt-what-it-does-and-does-not-do/": [
 "95a7174557",
 "2026-11-08"
 ],
+"/es/blog/marketplace-search-optimisation-sea/": [
+"a8f9c2940a",
+"2026-12-13"
+],
 "/es/blog/measuring-ai-visibility/": [
 "cafeee46b3",
 "2026-11-08"
+],
+"/es/blog/search-trends-2027-seo-aeo-geo/": [
+"c9881b6a01",
+"2026-12-13"
 ],
 "/es/blog/seo-aeo-geo-explained/": [
 "fa98f2053b",
@@ -143,21 +251,45 @@
 "e50b8d8cae",
 "2026-11-08"
 ],
+"/es/blog/trust-signals-ai-answers-repeat/": [
+"e53d864178",
+"2026-12-13"
+],
+"/es/blog/using-chatgpt-for-seo-research/": [
+"d57608e23e",
+"2026-12-13"
+],
+"/es/blog/when-people-switch-off-ai-overviews/": [
+"28913730d0",
+"2026-12-13"
+],
 "/fil/": [
-"9258c24dd8",
-"2026-11-08"
+"7ec0c42d36",
+"2026-12-13"
 ],
 "/fil/blog/": [
-"b5dc8dbfee",
-"2026-11-08"
+"2f0c71d7f0",
+"2026-12-13"
 ],
 "/fil/blog/ai-overviews-and-the-changing-click/": [
 "8215621637",
 "2026-11-08"
 ],
+"/fil/blog/ai-search-visibility-90-day-plan/": [
+"353af17140",
+"2026-12-13"
+],
 "/fil/blog/answer-first-writing-for-ai-citations/": [
 "88ce303f6d",
 "2026-11-08"
+],
+"/fil/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"39f6f7a848",
+"2026-12-13"
+],
+"/fil/blog/creator-content-and-ai-visibility/": [
+"93417be8e1",
+"2026-12-13"
 ],
 "/fil/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "6cc930a985",
@@ -167,6 +299,10 @@
 "709fda7cf1",
 "2026-11-08"
 ],
+"/fil/blog/editing-ai-content-for-search/": [
+"3c9e17ddf2",
+"2026-12-13"
+],
 "/fil/blog/entity-building-for-brands/": [
 "92db7ae522",
 "2026-11-08"
@@ -175,13 +311,25 @@
 "741c2f6de9",
 "2026-11-08"
 ],
+"/fil/blog/how-reasoning-models-choose-sources/": [
+"00446136c1",
+"2026-12-13"
+],
 "/fil/blog/llms-txt-what-it-does-and-does-not-do/": [
 "c3667e1dd2",
 "2026-11-08"
 ],
+"/fil/blog/marketplace-search-optimisation-sea/": [
+"413b8db5b2",
+"2026-12-13"
+],
 "/fil/blog/measuring-ai-visibility/": [
 "438cdaa7cd",
 "2026-11-08"
+],
+"/fil/blog/search-trends-2027-seo-aeo-geo/": [
+"c41baf9da9",
+"2026-12-13"
 ],
 "/fil/blog/seo-aeo-geo-explained/": [
 "daafd537ca",
@@ -191,21 +339,45 @@
 "2988563d50",
 "2026-11-08"
 ],
+"/fil/blog/trust-signals-ai-answers-repeat/": [
+"55179a4099",
+"2026-12-13"
+],
+"/fil/blog/using-chatgpt-for-seo-research/": [
+"3c6a1292c4",
+"2026-12-13"
+],
+"/fil/blog/when-people-switch-off-ai-overviews/": [
+"bf277de2d0",
+"2026-12-13"
+],
 "/fr/": [
-"01f83d8af5",
-"2026-11-08"
+"d0994845a9",
+"2026-12-13"
 ],
 "/fr/blog/": [
-"6f4a2fa280",
-"2026-11-08"
+"1ac40ccfe9",
+"2026-12-13"
 ],
 "/fr/blog/ai-overviews-and-the-changing-click/": [
 "40909e3192",
 "2026-11-08"
 ],
+"/fr/blog/ai-search-visibility-90-day-plan/": [
+"ed7b616a10",
+"2026-12-13"
+],
 "/fr/blog/answer-first-writing-for-ai-citations/": [
 "8d09d1867d",
 "2026-11-08"
+],
+"/fr/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"33c1af5522",
+"2026-12-13"
+],
+"/fr/blog/creator-content-and-ai-visibility/": [
+"724b7af413",
+"2026-12-13"
 ],
 "/fr/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "3f9d19e89a",
@@ -215,6 +387,10 @@
 "0722aa85b6",
 "2026-11-08"
 ],
+"/fr/blog/editing-ai-content-for-search/": [
+"e1e6061f6f",
+"2026-12-13"
+],
 "/fr/blog/entity-building-for-brands/": [
 "e1200bb70f",
 "2026-11-08"
@@ -223,13 +399,25 @@
 "f3bffa6b3d",
 "2026-11-08"
 ],
+"/fr/blog/how-reasoning-models-choose-sources/": [
+"967e9d8c8b",
+"2026-12-13"
+],
 "/fr/blog/llms-txt-what-it-does-and-does-not-do/": [
 "84cc1ebd76",
 "2026-11-08"
 ],
+"/fr/blog/marketplace-search-optimisation-sea/": [
+"c647f29b7a",
+"2026-12-13"
+],
 "/fr/blog/measuring-ai-visibility/": [
 "a53dac7e95",
 "2026-11-08"
+],
+"/fr/blog/search-trends-2027-seo-aeo-geo/": [
+"04a679a5d8",
+"2026-12-13"
 ],
 "/fr/blog/seo-aeo-geo-explained/": [
 "aa345a669b",
@@ -239,21 +427,45 @@
 "4a165a05d7",
 "2026-11-08"
 ],
+"/fr/blog/trust-signals-ai-answers-repeat/": [
+"f592460779",
+"2026-12-13"
+],
+"/fr/blog/using-chatgpt-for-seo-research/": [
+"d2299d72ab",
+"2026-12-13"
+],
+"/fr/blog/when-people-switch-off-ai-overviews/": [
+"2ded2c0486",
+"2026-12-13"
+],
 "/hi/": [
-"f93fbeeb3c",
-"2026-11-08"
+"8de0b90c8f",
+"2026-12-13"
 ],
 "/hi/blog/": [
-"2feff93069",
-"2026-11-08"
+"c69446c518",
+"2026-12-13"
 ],
 "/hi/blog/ai-overviews-and-the-changing-click/": [
 "289b007e32",
 "2026-11-08"
 ],
+"/hi/blog/ai-search-visibility-90-day-plan/": [
+"623670a815",
+"2026-12-13"
+],
 "/hi/blog/answer-first-writing-for-ai-citations/": [
 "bb0187d9f9",
 "2026-11-08"
+],
+"/hi/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"f946dcb91b",
+"2026-12-13"
+],
+"/hi/blog/creator-content-and-ai-visibility/": [
+"b55498f8a5",
+"2026-12-13"
 ],
 "/hi/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "af455dd329",
@@ -263,6 +475,10 @@
 "4c4926e918",
 "2026-11-08"
 ],
+"/hi/blog/editing-ai-content-for-search/": [
+"3c9fb4b5a8",
+"2026-12-13"
+],
 "/hi/blog/entity-building-for-brands/": [
 "2b924aba3c",
 "2026-11-08"
@@ -271,13 +487,25 @@
 "39157c50cc",
 "2026-11-08"
 ],
+"/hi/blog/how-reasoning-models-choose-sources/": [
+"166d755dbc",
+"2026-12-13"
+],
 "/hi/blog/llms-txt-what-it-does-and-does-not-do/": [
 "92efd81579",
 "2026-11-08"
 ],
+"/hi/blog/marketplace-search-optimisation-sea/": [
+"d8ff08ac67",
+"2026-12-13"
+],
 "/hi/blog/measuring-ai-visibility/": [
 "9f66c56e89",
 "2026-11-08"
+],
+"/hi/blog/search-trends-2027-seo-aeo-geo/": [
+"921c9f4bd4",
+"2026-12-13"
 ],
 "/hi/blog/seo-aeo-geo-explained/": [
 "ba0d1d888e",
@@ -287,21 +515,45 @@
 "36630bf1cf",
 "2026-11-08"
 ],
+"/hi/blog/trust-signals-ai-answers-repeat/": [
+"b3be814b38",
+"2026-12-13"
+],
+"/hi/blog/using-chatgpt-for-seo-research/": [
+"0a283bde1c",
+"2026-12-13"
+],
+"/hi/blog/when-people-switch-off-ai-overviews/": [
+"667c0942d4",
+"2026-12-13"
+],
 "/id/": [
-"207b64c831",
-"2026-11-08"
+"cffcbbb169",
+"2026-12-13"
 ],
 "/id/blog/": [
-"f1d25d4844",
-"2026-11-08"
+"f29aceaa64",
+"2026-12-13"
 ],
 "/id/blog/ai-overviews-and-the-changing-click/": [
 "f161fe60e6",
 "2026-11-08"
 ],
+"/id/blog/ai-search-visibility-90-day-plan/": [
+"1b33932edc",
+"2026-12-13"
+],
 "/id/blog/answer-first-writing-for-ai-citations/": [
 "636d35a29a",
 "2026-11-08"
+],
+"/id/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"cb70df2f71",
+"2026-12-13"
+],
+"/id/blog/creator-content-and-ai-visibility/": [
+"5a5952a3c8",
+"2026-12-13"
 ],
 "/id/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "e14236b8cd",
@@ -311,6 +563,10 @@
 "3a21c4167d",
 "2026-11-08"
 ],
+"/id/blog/editing-ai-content-for-search/": [
+"3c2961a46e",
+"2026-12-13"
+],
 "/id/blog/entity-building-for-brands/": [
 "af1fd41a2b",
 "2026-11-08"
@@ -319,13 +575,25 @@
 "fbd4277b72",
 "2026-11-08"
 ],
+"/id/blog/how-reasoning-models-choose-sources/": [
+"c424416224",
+"2026-12-13"
+],
 "/id/blog/llms-txt-what-it-does-and-does-not-do/": [
 "26c9f77aa4",
 "2026-11-08"
 ],
+"/id/blog/marketplace-search-optimisation-sea/": [
+"a16cbf686b",
+"2026-12-13"
+],
 "/id/blog/measuring-ai-visibility/": [
 "1edeb580fd",
 "2026-11-08"
+],
+"/id/blog/search-trends-2027-seo-aeo-geo/": [
+"428c3afce5",
+"2026-12-13"
 ],
 "/id/blog/seo-aeo-geo-explained/": [
 "9e6709ace8",
@@ -335,21 +603,45 @@
 "9bd4c514f7",
 "2026-11-08"
 ],
+"/id/blog/trust-signals-ai-answers-repeat/": [
+"4834a9517c",
+"2026-12-13"
+],
+"/id/blog/using-chatgpt-for-seo-research/": [
+"188885b7e1",
+"2026-12-13"
+],
+"/id/blog/when-people-switch-off-ai-overviews/": [
+"4f746def42",
+"2026-12-13"
+],
 "/ja/": [
-"1d6d509882",
-"2026-11-08"
+"29f925ba63",
+"2026-12-13"
 ],
 "/ja/blog/": [
-"e0cb80d909",
-"2026-11-08"
+"cf24a7545a",
+"2026-12-13"
 ],
 "/ja/blog/ai-overviews-and-the-changing-click/": [
 "0d10b765fd",
 "2026-11-08"
 ],
+"/ja/blog/ai-search-visibility-90-day-plan/": [
+"5151c324f2",
+"2026-12-13"
+],
 "/ja/blog/answer-first-writing-for-ai-citations/": [
 "970346bc26",
 "2026-11-08"
+],
+"/ja/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"1c6a26298e",
+"2026-12-13"
+],
+"/ja/blog/creator-content-and-ai-visibility/": [
+"e6468e4558",
+"2026-12-13"
 ],
 "/ja/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "2963ea8cb4",
@@ -359,6 +651,10 @@
 "2410d5281e",
 "2026-11-08"
 ],
+"/ja/blog/editing-ai-content-for-search/": [
+"13fdda4d7b",
+"2026-12-13"
+],
 "/ja/blog/entity-building-for-brands/": [
 "fe107447ad",
 "2026-11-08"
@@ -367,13 +663,25 @@
 "a56d3665a6",
 "2026-11-08"
 ],
+"/ja/blog/how-reasoning-models-choose-sources/": [
+"b1877870fb",
+"2026-12-13"
+],
 "/ja/blog/llms-txt-what-it-does-and-does-not-do/": [
 "1d0d6e7995",
 "2026-11-08"
 ],
+"/ja/blog/marketplace-search-optimisation-sea/": [
+"c54afbcc45",
+"2026-12-13"
+],
 "/ja/blog/measuring-ai-visibility/": [
 "f08a51cf5f",
 "2026-11-08"
+],
+"/ja/blog/search-trends-2027-seo-aeo-geo/": [
+"8d74967091",
+"2026-12-13"
 ],
 "/ja/blog/seo-aeo-geo-explained/": [
 "35e8029e2f",
@@ -383,21 +691,45 @@
 "0485e6dee7",
 "2026-11-08"
 ],
+"/ja/blog/trust-signals-ai-answers-repeat/": [
+"669177c9a0",
+"2026-12-13"
+],
+"/ja/blog/using-chatgpt-for-seo-research/": [
+"1287746990",
+"2026-12-13"
+],
+"/ja/blog/when-people-switch-off-ai-overviews/": [
+"71ae956e2d",
+"2026-12-13"
+],
 "/ko/": [
-"12eb4887a1",
-"2026-11-08"
+"d58b1fe99d",
+"2026-12-13"
 ],
 "/ko/blog/": [
-"181647e837",
-"2026-11-08"
+"5dbfe2ca5e",
+"2026-12-13"
 ],
 "/ko/blog/ai-overviews-and-the-changing-click/": [
 "90361202ac",
 "2026-11-08"
 ],
+"/ko/blog/ai-search-visibility-90-day-plan/": [
+"a9b516c383",
+"2026-12-13"
+],
 "/ko/blog/answer-first-writing-for-ai-citations/": [
 "28d08d1e54",
 "2026-11-08"
+],
+"/ko/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"a7ff7f5b6d",
+"2026-12-13"
+],
+"/ko/blog/creator-content-and-ai-visibility/": [
+"cebdf5c94e",
+"2026-12-13"
 ],
 "/ko/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "ee9135dc8d",
@@ -407,6 +739,10 @@
 "fa97327e18",
 "2026-11-08"
 ],
+"/ko/blog/editing-ai-content-for-search/": [
+"38473bed96",
+"2026-12-13"
+],
 "/ko/blog/entity-building-for-brands/": [
 "1ef7524470",
 "2026-11-08"
@@ -415,13 +751,25 @@
 "3778094f49",
 "2026-11-08"
 ],
+"/ko/blog/how-reasoning-models-choose-sources/": [
+"0c6946d953",
+"2026-12-13"
+],
 "/ko/blog/llms-txt-what-it-does-and-does-not-do/": [
 "3fe1285425",
 "2026-11-08"
 ],
+"/ko/blog/marketplace-search-optimisation-sea/": [
+"e07106c5ce",
+"2026-12-13"
+],
 "/ko/blog/measuring-ai-visibility/": [
 "16509030d6",
 "2026-11-08"
+],
+"/ko/blog/search-trends-2027-seo-aeo-geo/": [
+"c5e00c6f0a",
+"2026-12-13"
 ],
 "/ko/blog/seo-aeo-geo-explained/": [
 "e4a4765a3b",
@@ -431,21 +779,45 @@
 "868c3f4d82",
 "2026-11-08"
 ],
+"/ko/blog/trust-signals-ai-answers-repeat/": [
+"b1d168f31b",
+"2026-12-13"
+],
+"/ko/blog/using-chatgpt-for-seo-research/": [
+"534ca67369",
+"2026-12-13"
+],
+"/ko/blog/when-people-switch-off-ai-overviews/": [
+"c03f76d9db",
+"2026-12-13"
+],
 "/ms/": [
-"88df653b6f",
-"2026-11-08"
+"2b1c5b833d",
+"2026-12-13"
 ],
 "/ms/blog/": [
-"e3c03dafb1",
-"2026-11-08"
+"589e650c19",
+"2026-12-13"
 ],
 "/ms/blog/ai-overviews-and-the-changing-click/": [
 "9e35cb064c",
 "2026-11-08"
 ],
+"/ms/blog/ai-search-visibility-90-day-plan/": [
+"3e81c3459e",
+"2026-12-13"
+],
 "/ms/blog/answer-first-writing-for-ai-citations/": [
 "a3e3d6879e",
 "2026-11-08"
+],
+"/ms/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"1910c17ab4",
+"2026-12-13"
+],
+"/ms/blog/creator-content-and-ai-visibility/": [
+"473ab7a58c",
+"2026-12-13"
 ],
 "/ms/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "7cf2b0f8a0",
@@ -455,6 +827,10 @@
 "a446b8cbd6",
 "2026-11-08"
 ],
+"/ms/blog/editing-ai-content-for-search/": [
+"790272cb5e",
+"2026-12-13"
+],
 "/ms/blog/entity-building-for-brands/": [
 "85e6125c0b",
 "2026-11-08"
@@ -463,13 +839,25 @@
 "4f3a15b06b",
 "2026-11-08"
 ],
+"/ms/blog/how-reasoning-models-choose-sources/": [
+"6277e198bb",
+"2026-12-13"
+],
 "/ms/blog/llms-txt-what-it-does-and-does-not-do/": [
 "2d0018ef38",
 "2026-11-08"
 ],
+"/ms/blog/marketplace-search-optimisation-sea/": [
+"cf88c8b800",
+"2026-12-13"
+],
 "/ms/blog/measuring-ai-visibility/": [
 "7860440459",
 "2026-11-08"
+],
+"/ms/blog/search-trends-2027-seo-aeo-geo/": [
+"50a29921a1",
+"2026-12-13"
 ],
 "/ms/blog/seo-aeo-geo-explained/": [
 "20503698d9",
@@ -479,21 +867,45 @@
 "6c77f24a24",
 "2026-11-08"
 ],
+"/ms/blog/trust-signals-ai-answers-repeat/": [
+"a86ebf9ef3",
+"2026-12-13"
+],
+"/ms/blog/using-chatgpt-for-seo-research/": [
+"4fee4816b4",
+"2026-12-13"
+],
+"/ms/blog/when-people-switch-off-ai-overviews/": [
+"529636673c",
+"2026-12-13"
+],
 "/pt/": [
-"720b0b8577",
-"2026-11-08"
+"6c05be8aff",
+"2026-12-13"
 ],
 "/pt/blog/": [
-"659edcbd78",
-"2026-11-08"
+"26d0ccd083",
+"2026-12-13"
 ],
 "/pt/blog/ai-overviews-and-the-changing-click/": [
 "470875cace",
 "2026-11-08"
 ],
+"/pt/blog/ai-search-visibility-90-day-plan/": [
+"f70448fac5",
+"2026-12-13"
+],
 "/pt/blog/answer-first-writing-for-ai-citations/": [
 "050a69e295",
 "2026-11-08"
+],
+"/pt/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"a2f959e7a1",
+"2026-12-13"
+],
+"/pt/blog/creator-content-and-ai-visibility/": [
+"58d31ee217",
+"2026-12-13"
 ],
 "/pt/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "6a16593a06",
@@ -503,6 +915,10 @@
 "5f887ce549",
 "2026-11-08"
 ],
+"/pt/blog/editing-ai-content-for-search/": [
+"0ad1b2161f",
+"2026-12-13"
+],
 "/pt/blog/entity-building-for-brands/": [
 "58193435d3",
 "2026-11-08"
@@ -511,13 +927,25 @@
 "b79219f0c3",
 "2026-11-08"
 ],
+"/pt/blog/how-reasoning-models-choose-sources/": [
+"d03ceb5680",
+"2026-12-13"
+],
 "/pt/blog/llms-txt-what-it-does-and-does-not-do/": [
 "2239cbb8b6",
 "2026-11-08"
 ],
+"/pt/blog/marketplace-search-optimisation-sea/": [
+"7e8bc3bca9",
+"2026-12-13"
+],
 "/pt/blog/measuring-ai-visibility/": [
 "e8d1b2a2b5",
 "2026-11-08"
+],
+"/pt/blog/search-trends-2027-seo-aeo-geo/": [
+"fbd320e4cb",
+"2026-12-13"
 ],
 "/pt/blog/seo-aeo-geo-explained/": [
 "fe46bdb382",
@@ -527,21 +955,45 @@
 "52b1978795",
 "2026-11-08"
 ],
+"/pt/blog/trust-signals-ai-answers-repeat/": [
+"8a1fb1637a",
+"2026-12-13"
+],
+"/pt/blog/using-chatgpt-for-seo-research/": [
+"3763d8a7d7",
+"2026-12-13"
+],
+"/pt/blog/when-people-switch-off-ai-overviews/": [
+"4e7dfb8322",
+"2026-12-13"
+],
 "/ru/": [
-"851077981a",
-"2026-11-08"
+"993ad5b608",
+"2026-12-13"
 ],
 "/ru/blog/": [
-"06cb082a4f",
-"2026-11-08"
+"204d5869e7",
+"2026-12-13"
 ],
 "/ru/blog/ai-overviews-and-the-changing-click/": [
 "ecbf7b2b1f",
 "2026-11-08"
 ],
+"/ru/blog/ai-search-visibility-90-day-plan/": [
+"1ca64540f7",
+"2026-12-13"
+],
 "/ru/blog/answer-first-writing-for-ai-citations/": [
 "247de6fc92",
 "2026-11-08"
+],
+"/ru/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"55e626da1e",
+"2026-12-13"
+],
+"/ru/blog/creator-content-and-ai-visibility/": [
+"65be4a6c48",
+"2026-12-13"
 ],
 "/ru/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "2ce9f50f6c",
@@ -551,6 +1003,10 @@
 "a8646a29ed",
 "2026-11-08"
 ],
+"/ru/blog/editing-ai-content-for-search/": [
+"f7dd20f797",
+"2026-12-13"
+],
 "/ru/blog/entity-building-for-brands/": [
 "038272350c",
 "2026-11-08"
@@ -559,13 +1015,25 @@
 "abdba273d2",
 "2026-11-08"
 ],
+"/ru/blog/how-reasoning-models-choose-sources/": [
+"f728a9c678",
+"2026-12-13"
+],
 "/ru/blog/llms-txt-what-it-does-and-does-not-do/": [
 "9ff3ad140d",
 "2026-11-08"
 ],
+"/ru/blog/marketplace-search-optimisation-sea/": [
+"08bd7a1bde",
+"2026-12-13"
+],
 "/ru/blog/measuring-ai-visibility/": [
 "c4cc4be1db",
 "2026-11-08"
+],
+"/ru/blog/search-trends-2027-seo-aeo-geo/": [
+"5db9bff68a",
+"2026-12-13"
 ],
 "/ru/blog/seo-aeo-geo-explained/": [
 "cb69a1ebbc",
@@ -575,21 +1043,45 @@
 "2b7caed69e",
 "2026-11-08"
 ],
+"/ru/blog/trust-signals-ai-answers-repeat/": [
+"52a8ce2e45",
+"2026-12-13"
+],
+"/ru/blog/using-chatgpt-for-seo-research/": [
+"4d20c02ab4",
+"2026-12-13"
+],
+"/ru/blog/when-people-switch-off-ai-overviews/": [
+"8ec348daa6",
+"2026-12-13"
+],
 "/th/": [
-"a61ddb6e46",
-"2026-11-08"
+"320941949d",
+"2026-12-13"
 ],
 "/th/blog/": [
-"79c017f9b9",
-"2026-11-08"
+"1227894fc2",
+"2026-12-13"
 ],
 "/th/blog/ai-overviews-and-the-changing-click/": [
 "15bab1cab4",
 "2026-11-08"
 ],
+"/th/blog/ai-search-visibility-90-day-plan/": [
+"e65d572eed",
+"2026-12-13"
+],
 "/th/blog/answer-first-writing-for-ai-citations/": [
 "686194b5cf",
 "2026-11-08"
+],
+"/th/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"7b93acc422",
+"2026-12-13"
+],
+"/th/blog/creator-content-and-ai-visibility/": [
+"632d60de43",
+"2026-12-13"
 ],
 "/th/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "11420c1c81",
@@ -599,6 +1091,10 @@
 "9447afde4e",
 "2026-11-08"
 ],
+"/th/blog/editing-ai-content-for-search/": [
+"c0d04a7188",
+"2026-12-13"
+],
 "/th/blog/entity-building-for-brands/": [
 "14de51efc1",
 "2026-11-08"
@@ -607,13 +1103,25 @@
 "f4e3d64b38",
 "2026-11-08"
 ],
+"/th/blog/how-reasoning-models-choose-sources/": [
+"d0533e7ad5",
+"2026-12-13"
+],
 "/th/blog/llms-txt-what-it-does-and-does-not-do/": [
 "8ec8cc2fd2",
 "2026-11-08"
 ],
+"/th/blog/marketplace-search-optimisation-sea/": [
+"64d007ea51",
+"2026-12-13"
+],
 "/th/blog/measuring-ai-visibility/": [
 "b1c7f933af",
 "2026-11-08"
+],
+"/th/blog/search-trends-2027-seo-aeo-geo/": [
+"a28f1acb55",
+"2026-12-13"
 ],
 "/th/blog/seo-aeo-geo-explained/": [
 "9a03f7ae8b",
@@ -623,21 +1131,45 @@
 "7040f890d8",
 "2026-11-08"
 ],
+"/th/blog/trust-signals-ai-answers-repeat/": [
+"735e8fd4f4",
+"2026-12-13"
+],
+"/th/blog/using-chatgpt-for-seo-research/": [
+"c07a263a40",
+"2026-12-13"
+],
+"/th/blog/when-people-switch-off-ai-overviews/": [
+"a05aa9f07d",
+"2026-12-13"
+],
 "/vi/": [
-"57a5c0c128",
-"2026-11-08"
+"6d9162c8c5",
+"2026-12-13"
 ],
 "/vi/blog/": [
-"2cb2a4890b",
-"2026-11-08"
+"b0c961d670",
+"2026-12-13"
 ],
 "/vi/blog/ai-overviews-and-the-changing-click/": [
 "3ac2392e3e",
 "2026-11-08"
 ],
+"/vi/blog/ai-search-visibility-90-day-plan/": [
+"8deb0c4f0f",
+"2026-12-13"
+],
 "/vi/blog/answer-first-writing-for-ai-citations/": [
 "779e2a0d0a",
 "2026-11-08"
+],
+"/vi/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"b5905c6c4c",
+"2026-12-13"
+],
+"/vi/blog/creator-content-and-ai-visibility/": [
+"9d67c3d90c",
+"2026-12-13"
 ],
 "/vi/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "99c390f984",
@@ -647,6 +1179,10 @@
 "86becd8142",
 "2026-11-08"
 ],
+"/vi/blog/editing-ai-content-for-search/": [
+"862c7620c7",
+"2026-12-13"
+],
 "/vi/blog/entity-building-for-brands/": [
 "7c6b360453",
 "2026-11-08"
@@ -655,13 +1191,25 @@
 "7867d2bb8d",
 "2026-11-08"
 ],
+"/vi/blog/how-reasoning-models-choose-sources/": [
+"c5ad9abd5c",
+"2026-12-13"
+],
 "/vi/blog/llms-txt-what-it-does-and-does-not-do/": [
 "1e5b692965",
 "2026-11-08"
 ],
+"/vi/blog/marketplace-search-optimisation-sea/": [
+"727999f894",
+"2026-12-13"
+],
 "/vi/blog/measuring-ai-visibility/": [
 "48f113540f",
 "2026-11-08"
+],
+"/vi/blog/search-trends-2027-seo-aeo-geo/": [
+"2897359045",
+"2026-12-13"
 ],
 "/vi/blog/seo-aeo-geo-explained/": [
 "f1643bc5f6",
@@ -671,21 +1219,45 @@
 "9143b8e17c",
 "2026-11-08"
 ],
+"/vi/blog/trust-signals-ai-answers-repeat/": [
+"0a44abd533",
+"2026-12-13"
+],
+"/vi/blog/using-chatgpt-for-seo-research/": [
+"fe6d7042f7",
+"2026-12-13"
+],
+"/vi/blog/when-people-switch-off-ai-overviews/": [
+"ca08e2a896",
+"2026-12-13"
+],
 "/zh-hans/": [
-"8f3b756df5",
-"2026-11-08"
+"923f32d950",
+"2026-12-13"
 ],
 "/zh-hans/blog/": [
-"07a8f61fe9",
-"2026-11-08"
+"3574049e06",
+"2026-12-13"
 ],
 "/zh-hans/blog/ai-overviews-and-the-changing-click/": [
 "35b7a177a2",
 "2026-11-08"
 ],
+"/zh-hans/blog/ai-search-visibility-90-day-plan/": [
+"095d62f208",
+"2026-12-13"
+],
 "/zh-hans/blog/answer-first-writing-for-ai-citations/": [
 "15cee115e6",
 "2026-11-08"
+],
+"/zh-hans/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"9d0e1669d3",
+"2026-12-13"
+],
+"/zh-hans/blog/creator-content-and-ai-visibility/": [
+"529a373957",
+"2026-12-13"
 ],
 "/zh-hans/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "fb13004926",
@@ -695,6 +1267,10 @@
 "0003e6298a",
 "2026-11-08"
 ],
+"/zh-hans/blog/editing-ai-content-for-search/": [
+"d3d65a66cf",
+"2026-12-13"
+],
 "/zh-hans/blog/entity-building-for-brands/": [
 "a7d820ac44",
 "2026-11-08"
@@ -703,13 +1279,25 @@
 "087479e032",
 "2026-11-08"
 ],
+"/zh-hans/blog/how-reasoning-models-choose-sources/": [
+"cdb5d7e3d3",
+"2026-12-13"
+],
 "/zh-hans/blog/llms-txt-what-it-does-and-does-not-do/": [
 "1d24eeed3f",
 "2026-11-08"
 ],
+"/zh-hans/blog/marketplace-search-optimisation-sea/": [
+"973bc4698a",
+"2026-12-13"
+],
 "/zh-hans/blog/measuring-ai-visibility/": [
 "5219349d59",
 "2026-11-08"
+],
+"/zh-hans/blog/search-trends-2027-seo-aeo-geo/": [
+"1ade090798",
+"2026-12-13"
 ],
 "/zh-hans/blog/seo-aeo-geo-explained/": [
 "c898143c02",
@@ -719,21 +1307,45 @@
 "cc73fef9c6",
 "2026-11-08"
 ],
+"/zh-hans/blog/trust-signals-ai-answers-repeat/": [
+"5f599907d9",
+"2026-12-13"
+],
+"/zh-hans/blog/using-chatgpt-for-seo-research/": [
+"c38774f1a5",
+"2026-12-13"
+],
+"/zh-hans/blog/when-people-switch-off-ai-overviews/": [
+"324d3a6087",
+"2026-12-13"
+],
 "/zh-hant/": [
-"942d0d44c9",
-"2026-11-08"
+"7958e039bd",
+"2026-12-13"
 ],
 "/zh-hant/blog/": [
-"8c67571f7c",
-"2026-11-08"
+"f0fd23c9bd",
+"2026-12-13"
 ],
 "/zh-hant/blog/ai-overviews-and-the-changing-click/": [
 "4f3092f94f",
 "2026-11-08"
 ],
+"/zh-hant/blog/ai-search-visibility-90-day-plan/": [
+"b2dafb3778",
+"2026-12-13"
+],
 "/zh-hant/blog/answer-first-writing-for-ai-citations/": [
 "4261541be0",
 "2026-11-08"
+],
+"/zh-hant/blog/choosing-the-best-seo-tool-for-ai-search/": [
+"e6aced1382",
+"2026-12-13"
+],
+"/zh-hant/blog/creator-content-and-ai-visibility/": [
+"2272665d71",
+"2026-12-13"
 ],
 "/zh-hant/blog/differentiation-when-ai-makes-everyone-sound-the-same/": [
 "91d2f67a03",
@@ -743,6 +1355,10 @@
 "c2add8aeb4",
 "2026-11-08"
 ],
+"/zh-hant/blog/editing-ai-content-for-search/": [
+"977b79ed99",
+"2026-12-13"
+],
 "/zh-hant/blog/entity-building-for-brands/": [
 "a746c2304b",
 "2026-11-08"
@@ -751,13 +1367,25 @@
 "2a1670b6db",
 "2026-11-08"
 ],
+"/zh-hant/blog/how-reasoning-models-choose-sources/": [
+"6311971728",
+"2026-12-13"
+],
 "/zh-hant/blog/llms-txt-what-it-does-and-does-not-do/": [
 "12ea346096",
 "2026-11-08"
 ],
+"/zh-hant/blog/marketplace-search-optimisation-sea/": [
+"bcdeaf4747",
+"2026-12-13"
+],
 "/zh-hant/blog/measuring-ai-visibility/": [
 "32fd03b0e3",
 "2026-11-08"
+],
+"/zh-hant/blog/search-trends-2027-seo-aeo-geo/": [
+"1a2e273956",
+"2026-12-13"
 ],
 "/zh-hant/blog/seo-aeo-geo-explained/": [
 "01101d0212",
@@ -766,5 +1394,17 @@
 "/zh-hant/blog/structured-data-for-ai-search/": [
 "82dc4b4d22",
 "2026-11-08"
+],
+"/zh-hant/blog/trust-signals-ai-answers-repeat/": [
+"1d562de1fa",
+"2026-12-13"
+],
+"/zh-hant/blog/using-chatgpt-for-seo-research/": [
+"157d6e719f",
+"2026-12-13"
+],
+"/zh-hant/blog/when-people-switch-off-ai-overviews/": [
+"4e374f9c64",
+"2026-12-13"
 ]
 }

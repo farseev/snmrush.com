@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://snmrush.com/): SNMRush is an SEO, AEO and GEO agency. We get brands ranked in search, cited in AI answers and mentioned where buyers ask questions.
-- [Blog](https://snmrush.com/blog/): ten articles
+- [Blog](https://snmrush.com/blog/): twenty articles
 - [Brand guidelines](https://snmrush.com/brand/)
 
 ## Articles
+- [AI search visibility: a 90-day plan for brands starting from zero](https://snmrush.com/blog/ai-search-visibility-90-day-plan/): Searches for AI search visibility rose more than tenfold this quarter. A practical 90-day plan: baseline, fix the foundations, answer the real questions, earn mentions.
+- [The best SEO tool for AI search: how to choose one that fits](https://snmrush.com/blog/choosing-the-best-seo-tool-for-ai-search/): Searches for the best SEO tool jumped sharply this quarter. How to choose an SEO stack for the AI era: rankings, AI answers, mentions and the work your team will actually do.
+- [People are trying to switch off AI Overviews. What should brands do?](https://snmrush.com/blog/when-people-switch-off-ai-overviews/): Searches for how to get rid of AI Overviews spiked in Singapore. What the frustration tells marketers, who still reads AI answers, and how to stay visible either way.
+- [What is a reasoning model, and how does it choose which brands to cite?](https://snmrush.com/blog/how-reasoning-models-choose-sources/): Searches for what a reasoning model is keep rising. A plain explanation of reasoning models and research modes, and what they mean for content that wants to be cited.
+- [Humanising AI content: what search and AI engines actually reward](https://snmrush.com/blog/editing-ai-content-for-search/): Searches for how to humanise AI content and AI detectors keep climbing. Why passing a detector is the wrong goal, and the edits that make AI-assisted content rank and get cited.
+- [Marketplace search in Southeast Asia: getting found on Shopee, Lazada and TikTok Shop](https://snmrush.com/blog/marketplace-search-optimisation-sea/): Marketplace seller searches are surging in Singapore. How product search works on Southeast Asian marketplaces and how listings, reviews and content earn visibility there and in AI answers.
+- [Influencer content and AI visibility: how creator mentions feed search and AI answers](https://snmrush.com/blog/creator-content-and-ai-visibility/): Searches for influencer marketing platforms and strategy keep growing. How creator content shows up in search and AI answers, and how to brief creators so it helps visibility.
+- [How to use ChatGPT for SEO research without publishing generic content](https://snmrush.com/blog/using-chatgpt-for-seo-research/): Searches for how to use ChatGPT for marketing keep rising. Where AI assistants genuinely help SEO research and planning, where they mislead, and a workflow that keeps the thinking yours.
+- [Trust signals in the AI era: security, privacy and the facts AI answers repeat](https://snmrush.com/blog/trust-signals-ai-answers-repeat/): With hacking and data incidents trending, buyers ask assistants whether brands are safe. The trust signals search and AI engines pick up, and how to publish them honestly.
+- [Search trends for 2027: what changes for SEO, AEO and GEO](https://snmrush.com/blog/search-trends-2027-seo-aeo-geo/): Searches for new trends in digital marketing are climbing into the new year. Six search shifts we expect in 2027, grounded in this quarter's data, and what to do about each.
 - [llms.txt: what it does, what it doesn't, and whether to bother](https://snmrush.com/blog/llms-txt-what-it-does-and-does-not-do/): A practical guide to llms.txt: what the proposed file is, which AI tools read it, how to write one, and why it is no substitute for good content.
 - [Structured data for AI search: the schema that earns its keep](https://snmrush.com/blog/structured-data-for-ai-search/): Which schema.org types help search and AI engines understand your brand, how to implement them honestly, and what structured data cannot do.
 - [Entity building: how to make AI engines know who you are](https://snmrush.com/blog/entity-building-for-brands/): How brands become clear entities for search and AI: consistent facts, official profiles, third-party sources and the questions only you can answer.
@@ -51,6 +61,612 @@
 
 
 # Full articles
+
+
+# AI search visibility: a 90-day plan for brands starting from zero
+URL: https://snmrush.com/blog/ai-search-visibility-90-day-plan/ · Published 2026-12-13
+
+AI search visibility is how often, and how accurately, AI assistants and AI Overviews name your brand when people ask about your category. You can improve it in about 90 days: spend the first month measuring how engines describe you today, the second fixing the facts and pages they rely on, and the third publishing clear answers to real buyer questions and earning mentions in the places engines read.
+
+## Why is everyone asking about this now?
+
+On Google Trends, searches for "ai search visibility" rose by more than 1,000% in the three months to December 2026. Marketing teams have noticed that buyers ask an assistant before they open a search box, and that the assistant names only a few brands. The question is no longer whether this matters. It is where to start without wasting a quarter.
+
+## Days 1 to 30: measure before you change anything
+
+- **Write the prompt set.** List 30 to 50 questions a buyer would really ask: "best [category] for [use case]", "[you] vs [competitor]", "is [you] worth it".
+
+- **Run them across engines.** ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews. Record whether you are named, how you are described and which sources are cited.
+
+- **Score the gaps.** Missing entirely, named but wrong, or named but behind a competitor. Each needs a different fix.
+
+Our guide to [measuring AI visibility](https://snmrush.com/blog/measuring-ai-visibility/) covers sampling and scoring in more detail.
+
+## Days 31 to 60: fix the foundations
+
+Engines repeat what they can find and trust. Most early gains come from boring work:
+
+- One clear, consistent description of what you do, on your site and every official profile.
+
+- Pages that state facts plainly: prices, locations, who the product is for, what it does not do.
+
+- Structured data that matches the visible page. See [structured data for AI search](https://snmrush.com/blog/structured-data-for-ai-search/).
+
+- Crawlable pages, fast loading and no important content hidden behind scripts or logins.
+
+## Days 61 to 90: answer and be mentioned
+
+Now publish. Pick the ten questions where you are missing or misdescribed, and write a page for each that answers in the first paragraph, then supports the answer with evidence. Our piece on [answer-first writing](https://snmrush.com/blog/answer-first-writing-for-ai-citations/) shows the pattern.
+
+At the same time, work on mentions: reviews, comparisons, community answers and press in the sources engines tend to cite. Visibility in AI answers is partly a reputation outcome, which is why we pair this work with listening. Our sister brand [Somonitor](https://somonitor.ai/) shows which themes dominate the conversation engines summarise.
+
+> You cannot buy your way into an AI answer. You earn it by being the clearest, best-supported answer in the places engines read.
+
+## A worked example
+
+A B2B payroll provider in Southeast Asia found it was absent from every "best payroll software for SMEs in Malaysia" answer, while two competitors appeared in most. The cited sources were three comparison articles and a forum thread. The provider updated its pricing page with clear tiers, published an honest comparison page, answered the forum thread with a helpful reply and briefed one comparison site on its new features. Within three months it appeared in roughly half of the answers to that prompt.
+
+## What to report at day 90
+
+- Share of prompts where you are named, by engine.
+
+- Accuracy of how you are described.
+
+- Which sources engines cite for your category, and whether you appear in them.
+
+- Traffic and leads from AI referrals, where you can track them.
+
+## FAQ
+
+- **What is AI search visibility?** How often and how accurately AI assistants and AI Overviews name and describe your brand when people ask questions about your category.
+- **How long does it take to improve AI visibility?** Foundational fixes can show results in weeks. Most brands see meaningful change in about three months, as engines pick up new pages and mentions.
+- **Is AI visibility different from SEO?** It overlaps heavily. Many AI answers are grounded in search results, so SEO still matters, but AI visibility also depends on mentions and on answering questions clearly.
+
+
+# The best SEO tool for AI search: how to choose one that fits
+URL: https://snmrush.com/blog/choosing-the-best-seo-tool-for-ai-search/ · Published 2026-12-13
+
+The best SEO tool for AI search is the one that covers three surfaces your buyers use: classic rankings, AI answers and third-party mentions, and that fits your team's weekly workflow. Few single tools do all three well. Most brands combine a rank tracker and site auditor with a prompt-level AI visibility tracker and a listening or mention tool, then judge the stack by the decisions it changes.
+
+## Why is this question everywhere?
+
+Searches for "best seo tool" grew by well over 1,000% on Google Trends in late 2026. Part of the spike is new vendors: almost every SEO platform now claims AI visibility features, and a wave of AI-only trackers has arrived. Buyers are confused, and comparison lists that rank tools by feature count make it worse.
+
+## What should an SEO stack cover now?
+
+### Search
+
+- Rank tracking by market and device, including whether an AI Overview appears.
+
+- Technical audits: crawlability, speed, indexation, structured data errors.
+
+- Search Console and analytics connections, so you see clicks as well as positions.
+
+### Neural answers
+
+- A fixed prompt set run on a schedule across several assistants.
+
+- Whether you are named, how you are described and which sources are cited.
+
+- Comparison with named competitors on the same prompts.
+
+### Mentions
+
+- Where your brand and category are discussed: reviews, forums, social, press.
+
+- The themes and complaints that keep repeating, because engines repeat them too.
+
+## How do you test tools fairly?
+
+- **Use your own prompts and keywords.** Vendor demos always look good.
+
+- **Check the evidence.** Can you see the actual AI answer and its cited sources, not just a score?
+
+- **Check sampling.** AI answers vary. A tool that runs each prompt once tells you little.
+
+- **Time the workflow.** How long from a question to an answer you would put in front of a client?
+
+- **Ask what changed.** After two weeks, did the tool change one decision?
+
+> An SEO tool earns its fee when it changes what you publish next week, not when it adds another chart.
+
+## What are the common traps?
+
+- **Single "AI visibility scores"** with no visible prompts or answers behind them.
+
+- **Treating keyword volume as demand.** Many real questions have little or no recorded volume. See [finding the questions your audience asks](https://snmrush.com/blog/finding-the-questions-your-audience-asks/).
+
+- **Buying everything at once.** Start with one tool per surface and add only when a gap blocks a decision.
+
+## A simple scorecard
+
+- Coverage of the three surfaces (1 to 5 each).
+
+- Evidence: answers, sources and pages you can open (1 to 5).
+
+- Markets and languages you sell in (1 to 5).
+
+- Time to insight for your team (1 to 5).
+
+Whatever you choose, keep the measurement honest. Our guide to [measuring AI visibility](https://snmrush.com/blog/measuring-ai-visibility/) explains why repeated sampling matters more than any single dashboard.
+
+## FAQ
+
+- **Is there one best SEO tool?** Not for every team. The right choice depends on your markets, the surfaces you need to cover and how your team works. Most brands use two or three tools together.
+- **Do traditional SEO tools track AI answers?** Many now offer some AI tracking. Check that you can see the actual answers and cited sources, and that prompts are sampled more than once.
+- **Are free SEO tools enough?** Free tools such as Search Console are essential for search data. For AI answers and mentions, free options are limited, but manual prompt testing is a reasonable start.
+
+
+# People are trying to switch off AI Overviews. What should brands do?
+URL: https://snmrush.com/blog/when-people-switch-off-ai-overviews/ · Published 2026-12-13
+
+Many people want fewer AI summaries in search, but most still see and read them, and others actively prefer them. Brands should not bet on either camp. The safe strategy covers both: be the source an AI Overview cites, and keep pages strong enough to win the classic click from people who scroll past or filter to plain web results.
+
+## What does the search data show?
+
+In Singapore, searches for "how to get rid of ai overview" rose by more than 600% on Google Trends in late 2026, and worldwide searches for "how to remove ai from google search" doubled. Some users find summaries inaccurate or slow; others simply want links. There is no official switch to turn AI Overviews off, though Google's "Web" results filter shows plain links.
+
+## Who is frustrated, and who is not?
+
+The frustration is real but uneven. Researchers, technical users and people checking facts tend to want sources. People asking quick, everyday questions often like a short answer. In our own testing and in public conversation, irritation peaks when a summary is wrong or generic, not when it exists. That is a useful signal: engines are under pressure to cite better sources, and better sources are the ones that answer clearly and specifically.
+
+## What should brands do about it?
+
+### Be the source the summary uses
+
+If summaries stay, you want to be cited in them. That means pages that define, compare and answer directly, with facts engines can verify. Our article on [AI Overviews and the changing click](https://snmrush.com/blog/ai-overviews-and-the-changing-click/) covers what earns a citation.
+
+### Win the click from people who skip it
+
+People who scroll past or filter to web results are often the most deliberate researchers, and they are valuable. Give them a reason to click: a title that promises something the summary cannot, such as a calculator, a real comparison, local detail or first-hand data.
+
+### Watch the complaints in your category
+
+If AI summaries in your category are often wrong, that is an opening. Publish the correct, well-sourced answer and make it easy to find. Listening to what people say about AI answers, the work our sister brand [Somonitor](https://somonitor.ai/) does, shows which mistakes annoy them most.
+
+> People are not rejecting answers. They are rejecting bad answers. Be the good one.
+
+## A worked example
+
+A Singapore insurance comparison site saw clicks fall on "how much is travel insurance" queries after AI Overviews appeared. It noticed the summary quoted outdated prices and ignored pre-existing condition cover, a frequent complaint in forums. The site added a dated, clearly sourced price table and a plain section on pre-existing conditions. It began to be cited in the summary, and its click-through rate recovered among people who wanted the full table.
+
+## Checklist
+
+- Know which of your key queries show AI Overviews.
+
+- Check whether you are cited, and whether the summary is accurate.
+
+- Give every important page something worth clicking for.
+
+- Track clicks and citations together, not separately.
+
+## FAQ
+
+- **Can users turn off AI Overviews?** There is no official setting to disable them. Users can choose Google's Web results filter to see plain links instead.
+- **Do AI Overviews reduce clicks?** They often reduce clicks for simple questions. Clicks tend to hold up better for queries where people want detail, tools, local information or proof.
+- **How do we get cited in AI Overviews?** Answer the question clearly near the top of the page, support it with verifiable facts and keep the page crawlable and up to date.
+
+
+# What is a reasoning model, and how does it choose which brands to cite?
+URL: https://snmrush.com/blog/how-reasoning-models-choose-sources/ · Published 2026-12-13
+
+A reasoning model is an AI model that works through a problem in steps before it answers, often checking its own work. When it can search the web, it may run several searches, read many pages and compare them before writing. That favours content that is specific, consistent with other sources and easy to verify, and it penalises vague pages that say the same as everyone else.
+
+## Why are people asking?
+
+Searches for "what is a reasoning model" rose by about 200% on Google Trends this quarter. Assistants now offer "thinking" or "deep research" modes, and buyers increasingly use them for considered purchases: software, financial products, travel, education. For marketers, the question is practical: does a model that thinks choose sources differently?
+
+## What is a reasoning model, in plain terms?
+
+A standard model writes an answer in one pass. A reasoning model spends extra effort first: it breaks the question into parts, considers options and checks for errors before it replies. In research modes, it also plans searches, reads the results and decides what to search next. The final answer is usually longer and cites more sources.
+
+## How does that change which sources get cited?
+
+- **Breadth:** it reads more pages, so smaller but excellent sources have more chances to appear.
+
+- **Cross-checking:** claims that agree across sources are more likely to survive. Claims only you make, with no support, are more likely to be dropped.
+
+- **Specificity:** when it needs a number, a date or a condition, it looks for pages that state it plainly.
+
+- **Sub-questions:** it searches for parts of the question your page may answer even if it does not rank for the whole query.
+
+## What should content teams do?
+
+- **Answer sub-questions explicitly.** A buyer's question splits into price, fit, risks and alternatives. Give each a clear heading and a direct answer.
+
+- **State facts that can be checked.** Dates, prices, specifications, sources. Keep them consistent everywhere they appear. See [entity building](https://snmrush.com/blog/entity-building-for-brands/).
+
+- **Be honest about trade-offs.** Models comparing options value pages that admit limits; they read as more reliable.
+
+- **Earn independent support.** Third-party reviews and mentions corroborate your claims. See [earning citations and mentions](https://snmrush.com/blog/earning-citations-and-brand-mentions/).
+
+> A model that checks its work rewards content that can be checked.
+
+## A worked example
+
+An online university tested a research-mode query about part-time data science degrees in Asia. The answer cited a ranking site, two forums and a competitor's detailed fees page, but not the university, whose fees were inside a PDF. It published an HTML page with fees, entry requirements, study hours and an honest "who this is not for" section. In later runs, the model cited the new page when it broke the question down into cost and time commitment.
+
+## What should you not do?
+
+- Do not publish thin pages for every possible sub-question. Models compare quality, and thin pages lose.
+
+- Do not make claims you cannot support. Contradiction with other sources is a strong signal to discard.
+
+Our sister brand [GPT5 Marketing](https://gpt5.marketing/) writes about using reasoning models inside marketing work itself.
+
+## FAQ
+
+- **What is a reasoning model?** An AI model that works through a problem in steps before answering, often checking its own reasoning. In research modes it can also search and read many sources.
+- **Do reasoning models cite more sources?** Usually yes, especially in research modes. They read more pages and tend to cite several sources in a longer answer.
+- **How do we get cited by a reasoning model?** Answer each part of a buyer's question clearly, state checkable facts consistently and earn independent sources that support your claims.
+
+
+# Humanising AI content: what search and AI engines actually reward
+URL: https://snmrush.com/blog/editing-ai-content-for-search/ · Published 2026-12-13
+
+Search engines and AI assistants do not reward content for sounding human; they reward it for being useful, accurate and original. So the goal is not to beat an AI detector. It is to edit AI-assisted drafts until they contain what only you can add: first-hand experience, specific facts, a clear opinion and evidence. That kind of editing also happens to make content read as human.
+
+## Why is "humanise AI content" so popular?
+
+Searches for "how to humanize ai content" rose about 200% on Google Trends in late 2026, and searches for AI content detectors kept growing. Writers worry that AI-assisted pages will be penalised. Readers, meanwhile, are searching for ways to see less AI content. Both trends point to the same problem: a flood of generic text.
+
+## Do search engines penalise AI content?
+
+Google's public guidance is that it rewards helpful content however it is produced, and acts against content made mainly to manipulate rankings. AI assistants choose sources on similar grounds: clarity, accuracy and something new. A generic page fails whether a person or a model wrote it. Our article on [differentiation when AI makes everyone sound the same](https://snmrush.com/blog/differentiation-when-ai-makes-everyone-sound-the-same/) covers why.
+
+## Why is "beating the detector" the wrong goal?
+
+- Detectors are unreliable and disagree with each other.
+
+- Rewording tools that dodge detectors usually make text worse, not more useful.
+
+- Engines do not run your page through a consumer detector. They judge whether it answers the question better than alternatives.
+
+## What edits actually help?
+
+- **Add what only you know.** Results, numbers, client situations, photos, mistakes you made. This is the strongest signal of originality.
+
+- **Answer first.** Move the direct answer to the top and cut the warm-up. See [answer-first writing](https://snmrush.com/blog/answer-first-writing-for-ai-citations/).
+
+- **Replace generic claims with specific ones.** "Improves efficiency" becomes "cut weekly reporting from four hours to one".
+
+- **Take a position.** Say what you recommend and when you would not recommend it.
+
+- **Check every fact.** Drafts invent details. One wrong figure can cost a citation and trust.
+
+- **Cut the filler.** Remove sentences that would fit any article on the topic.
+
+> Content does not need to sound human. It needs to say something a human expert would put their name to.
+
+## A worked example
+
+A logistics company had 40 AI-drafted guides with flat traffic and no AI citations. Rather than running them through a rewording tool, it asked its operations team to add one real shipment example, current transit times and a "common mistakes" section to each of the ten most important guides. Those ten began to rank for longer questions and were cited in assistant answers on customs paperwork; the other 30 did not move.
+
+## A short editing checklist
+
+- Is there at least one fact, example or view that no competitor could copy?
+
+- Is the answer in the first paragraph?
+
+- Has someone with expertise checked every claim?
+
+- Would you be happy to see this quoted in an AI answer with your name on it?
+
+Our sister brand [GPT3 Marketing](https://gpt3.marketing/) goes deeper on editing workflows for AI-assisted writing.
+
+## FAQ
+
+- **Does Google penalise AI-generated content?** Google says it rewards helpful content regardless of how it is made, and acts against content created mainly to manipulate rankings.
+- **Should we use AI detectors before publishing?** They are not a reliable quality check. Editorial review for accuracy, originality and usefulness matters far more.
+- **How do we make AI-assisted content rank?** Add first-hand experience and specific facts, answer the question early, take a clear position and verify every claim.
+
+
+# Marketplace search in Southeast Asia: getting found on Shopee, Lazada and TikTok Shop
+URL: https://snmrush.com/blog/marketplace-search-optimisation-sea/ · Published 2026-12-13
+
+Marketplace search in Southeast Asia rewards listings that match the words shoppers use, convert well and keep customers happy. Clear titles, complete attributes, good images, steady sales, strong ratings and fast fulfilment all feed ranking. Because AI assistants increasingly draw on marketplace pages and reviews, the same work also shapes how your products are described in AI answers.
+
+## What does the search data show?
+
+In Singapore, Google Trends recorded breakout interest in Shopee seller programmes and rising searches for TikTok's seller centre in late 2026. Sellers are looking for an edge, and brands that sold mainly through their own sites are moving onto marketplaces. For many products in the region, the first search happens inside an app, not on Google.
+
+## How does marketplace search work?
+
+Each platform keeps its ranking details private, but the broad signals are consistent and publicly discussed by the platforms themselves:
+
+- **Relevance:** titles, categories and attributes that match the query.
+
+- **Performance:** click-through, conversion and sales over time.
+
+- **Service:** ratings, reviews, response time, cancellation and delivery speed.
+
+- **Participation:** campaigns, vouchers and programmes that platforms promote.
+
+## How should you write listings?
+
+- **Use shoppers' words.** Look at marketplace autocomplete and competitor titles. Include the terms people type, in the languages they type them, including common mixed-language phrases.
+
+- **Fill every attribute.** Filters depend on attributes. Missing size, material or compatibility can remove you from results.
+
+- **Front-load the key facts.** Brand, product type, key spec and variant in the first part of the title.
+
+- **Answer questions in the description.** Repeated buyer questions belong in the listing, not only in chat.
+
+- **Use images that answer questions.** Size comparisons, what is in the box, how to use it.
+
+## Why do reviews matter twice?
+
+Reviews drive marketplace ranking and conversion. They are also public text that AI assistants read when someone asks "is [product] good". Recurring complaints in reviews often appear in AI answers. Fixing the product issue and responding helpfully to reviews improves both. Our sister brand [Somonitor](https://somonitor.ai/) writes about listening to marketplace conversation in more detail.
+
+> On a marketplace, your listing is your landing page, your FAQ and, increasingly, your source for AI answers.
+
+## A worked example
+
+A home appliance brand's air purifiers ranked poorly on two marketplaces despite good products. Its titles used internal model names, and filter attributes such as room size were blank. It rewrote titles with shoppers' terms ("air purifier for bedroom 30 sqm"), completed attributes, added a room-size image and answered the most common question about filter replacement in the description. Search impressions rose, and assistant answers about purifiers for small rooms began to mention the model.
+
+## Checklist
+
+- Titles use shoppers' words and key specs.
+
+- All attributes complete for each variant.
+
+- Top buyer questions answered in the listing.
+
+- Review themes tracked and fixed at the source.
+
+- Your own site still states the same facts, so engines see consistency. See [entity building](https://snmrush.com/blog/entity-building-for-brands/).
+
+## FAQ
+
+- **Does Google SEO help marketplace rankings?** Not directly. Marketplaces use their own ranking signals. But consistent product facts across your site and marketplaces help search and AI engines describe you accurately.
+- **What matters most for marketplace search?** Relevant titles and attributes, conversion and sales history, ratings and reviews, and fulfilment performance.
+- **Do AI assistants use marketplace reviews?** Assistants that search the web can draw on public product pages and reviews, so recurring review themes can shape their answers.
+
+
+# Influencer content and AI visibility: how creator mentions feed search and AI answers
+URL: https://snmrush.com/blog/creator-content-and-ai-visibility/ · Published 2026-12-13
+
+Creator content now feeds visibility in three ways: videos and posts rank in search, their captions and transcripts are text that search and AI engines can read, and they generate the comments and discussions that engines summarise. Brands that brief creators to answer real buyer questions, name products clearly and say specific things get far more search and AI value from the same budget.
+
+## Why connect influencers and search?
+
+Searches for influencer marketing platforms rose by about 130% on Google Trends this quarter, and in Singapore searches for KOL marketing agencies broke out. Most of that budget is planned for reach and engagement. Very little is planned for what happens after the post: whether it is found in search and whether it shapes AI answers months later.
+
+## How does creator content reach search and AI answers?
+
+- **Video results:** search engines show short videos for many "how to" and "best" queries.
+
+- **Text engines can read:** captions, descriptions, on-screen text and spoken words that become transcripts.
+
+- **Conversation:** comments, forum threads and reviews that discuss what the creator said.
+
+- **Mentions:** blog posts and articles that cite the creator's review.
+
+## How should you brief creators for visibility?
+
+- **Give them a real question.** "Which sunscreen works under makeup in humid weather?" is better than "talk about our sunscreen". Use listening data to find these questions. See [finding the questions your audience asks](https://snmrush.com/blog/finding-the-questions-your-audience-asks/).
+
+- **Ask them to say the product name clearly.** Spoken and written, exactly as buyers would search it.
+
+- **Encourage specifics.** Real results, how long they used it, who it is not for. Specific claims are the ones engines repeat.
+
+- **Ask for a good caption.** A short written summary of the answer makes the post readable to machines.
+
+- **Keep disclosure clear.** Honest labelling protects trust, which affects how the content is discussed.
+
+> A creator who answers a real question in plain words builds visibility long after the campaign ends.
+
+## What about your own site?
+
+Link to strong creator reviews from relevant product pages, and embed them where they answer a question. Doing so connects your site and the creator's content as related sources about the same product.
+
+## A worked example
+
+A skincare brand ran two campaigns with similar budgets. In the first, creators posted mood videos with brand hashtags. In the second, each creator answered one question from listening data, such as "does it pill under foundation", named the product clearly and wrote a short caption. Six months later, the second campaign's videos still appeared in search for those questions, and assistant answers about sunscreen under makeup cited two of the creators' reviews.
+
+## Checklist
+
+- Every creator brief has one real buyer question.
+
+- Product names spoken and written clearly.
+
+- Captions summarise the answer in a sentence or two.
+
+- Strong reviews are linked from your product pages.
+
+- Comment themes are tracked after posting.
+
+Our sister brands [Mindfuse](https://mindfuse.sg/) and [Somonitor](https://somonitor.ai/) write about choosing and vetting creators with listening.
+
+## FAQ
+
+- **Does influencer content help SEO?** It can. Creator videos rank in search, and their captions, transcripts and the discussions they spark are text that search and AI engines read.
+- **How do we brief creators for AI visibility?** Give each creator a real buyer question, ask them to name the product clearly, encourage specific claims and request a short written caption.
+- **Should creator content link to our site?** Where platforms allow, yes. And link to strong creator reviews from your own product pages.
+
+
+# How to use ChatGPT for SEO research without publishing generic content
+URL: https://snmrush.com/blog/using-chatgpt-for-seo-research/ · Published 2026-12-13
+
+ChatGPT and similar assistants are good SEO research partners for structuring ideas, expanding question lists, drafting outlines and spotting gaps in a draft. They are poor sources of search volumes, rankings or facts, which they can invent. Use them to widen and organise your thinking, then check everything against real data and real audience conversation before you publish.
+
+## Why is this question growing?
+
+Searches for "how to use chatgpt for marketing" rose about 80% on Google Trends this quarter. Teams use assistants every day, but many results look the same: the assistant suggests the same topics and outlines to every brand that asks. That is how categories fill with interchangeable pages.
+
+## Where do assistants genuinely help?
+
+- **Expanding questions:** turning a seed topic into the sub-questions a buyer might have.
+
+- **Grouping:** clustering a long list of queries into themes and page plans.
+
+- **Outlining:** proposing a structure you then improve.
+
+- **Critiquing:** asking "what would a sceptical buyer still want to know after reading this?"
+
+- **Testing your visibility:** asking category questions to see how assistants describe you and your competitors.
+
+## Where do they mislead?
+
+- **Numbers:** search volumes, difficulty scores and traffic estimates may be invented.
+
+- **Facts:** product details, laws and statistics need checking every time.
+
+- **Originality:** by default, they produce the average view, which is the view everyone else already published.
+
+## A workflow that keeps the thinking yours
+
+- **Start from real questions.** Collect questions from customers, sales calls and public conversation first. See [finding the questions your audience asks](https://snmrush.com/blog/finding-the-questions-your-audience-asks/).
+
+- **Use the assistant to expand and group.** Ask it to find related sub-questions and cluster them.
+
+- **Check demand with real tools.** Search Console, keyword tools and Google Trends, not the assistant's guesses.
+
+- **Write the point of view yourself.** Decide what you believe and what evidence you have before drafting.
+
+- **Use the assistant as an editor.** Ask it to find vague claims, missing steps and unanswered questions.
+
+- **Fact-check and add experience.** See [humanising AI content](https://snmrush.com/blog/editing-ai-content-for-search/).
+
+> Use AI to widen your list of questions, never to decide your answers.
+
+## A worked example
+
+A travel insurance brand asked an assistant for blog ideas and got the same ten topics competitors had already published. It then pulled questions from its customer chat logs and travel forums, and asked the assistant to group them. One cluster stood out: questions about cover for motorbike rentals in Southeast Asia, a topic no competitor answered well. The brand's page on it became its most-cited article in assistant answers within a quarter.
+
+## Useful prompts
+
+- "Here are 60 customer questions. Group them into themes and name each theme."
+
+- "What would a sceptical buyer still want to know after reading this draft?"
+
+- "List every factual claim in this draft so I can verify each one."
+
+## FAQ
+
+- **Can ChatGPT do keyword research?** It can suggest related topics and questions, but it does not have reliable search volume data. Check demand with real SEO tools and Google Trends.
+- **Is it safe to publish ChatGPT-written content?** Only after expert editing and fact-checking. Unedited drafts are often generic and may contain invented details.
+- **How can ChatGPT help with AI visibility?** You can use it to test how assistants describe your category and brand, as long as you sample several times and record the answers.
+
+
+# Trust signals in the AI era: security, privacy and the facts AI answers repeat
+URL: https://snmrush.com/blog/trust-signals-ai-answers-repeat/ · Published 2026-12-13
+
+Before buying, more people ask assistants whether a company is safe, legitimate or trustworthy. Engines answer from what they can find: your own security and privacy information, independent reviews, news coverage and community discussion. Brands that publish clear, specific trust information and handle incidents openly give engines accurate material to repeat.
+
+## Why does trust matter more now?
+
+Throughout late 2026, Google Trends in Singapore was dominated by security terms: hackers, zero-day vulnerabilities, anti-scam measures, and searches linking well-known brands with AI tools and data incidents. People now ask assistants questions like "is [brand] safe to use" or "has [brand] been hacked". The answer they get shapes whether they buy.
+
+## What do engines use to answer trust questions?
+
+- **Your own pages:** security, privacy, terms, company details and contact information.
+
+- **Independent sources:** reviews, certifications, news and industry directories.
+
+- **Conversation:** forums, social posts and complaints, including old ones.
+
+- **Consistency:** whether these sources agree with each other.
+
+## Which trust signals should you publish?
+
+- **A plain security page.** What data you collect, how it is protected, certifications you actually hold, and how to report a vulnerability.
+
+- **A readable privacy summary.** A short version above the legal text: what you collect, why, and who sees it.
+
+- **AI use, stated clearly.** If you use AI with customer data, say how and what you do not do, such as training on customer content without consent.
+
+- **Real company details.** Registered name, address, leadership and contact routes, consistent everywhere. See [entity building](https://snmrush.com/blog/entity-building-for-brands/).
+
+- **Official channels.** A page listing your real accounts and what you will never ask for. It helps customers spot impersonators and gives engines a clear source.
+
+## What if you have had an incident?
+
+Engines will find it. A clear, dated incident page that explains what happened, who was affected and what changed gives them an accurate account to cite, instead of the most alarming forum post. Hiding it rarely works. Our sister brand [Somonitor](https://somonitor.ai/) writes about listening during trust crises.
+
+> Assistants will answer "can I trust this company?" either way. Give them the facts to answer it well.
+
+## A worked example
+
+A fintech app found that assistants answered "is [app] safe" by citing a two-year-old forum thread about a login bug, without mentioning the fix. The company published a security page covering encryption, its licence, two-factor login and a short history of the bug and its fix, then linked to it from its help centre. Within weeks, assistant answers referred to the licence and the fix, and the forum thread was mentioned as past history.
+
+## Checklist
+
+- Security, privacy and AI-use pages are clear and dated.
+
+- Company facts are consistent on your site and profiles.
+
+- An official channels page exists.
+
+- Past incidents have an honest public explanation.
+
+- You regularly ask assistants trust questions about your brand and record the answers.
+
+## FAQ
+
+- **What are trust signals for SEO?** Information that helps people and engines judge whether a business is legitimate and safe: company details, security and privacy pages, reviews, certifications and consistent facts.
+- **Do AI assistants mention data breaches?** They can, if incidents are covered in sources they read. A clear incident page helps them describe it accurately and in context.
+- **Should we publish how we use AI?** Yes, if you use AI with customer data. A clear statement reduces uncertainty and gives engines an accurate source.
+
+
+# Search trends for 2027: what changes for SEO, AEO and GEO
+URL: https://snmrush.com/blog/search-trends-2027-seo-aeo-geo/ · Published 2026-12-13
+
+In 2027, search will keep spreading across AI assistants, AI summaries, marketplaces and social platforms. The brands that stay visible will measure AI answers alongside rankings, write answer-first content with first-hand evidence, earn mentions in credible places, keep their facts consistent and make trust easy to verify. None of that replaces SEO; it widens it.
+
+## Why look ahead now?
+
+Searches for "new trends in digital marketing" rose about 180% on Google Trends in late 2026, as teams plan budgets for the new year. Below are six shifts we expect, each tied to something visible in this quarter's search data rather than speculation.
+
+## 1. AI visibility becomes a standard metric
+
+Searches for "ai search visibility" grew more than tenfold this quarter. In 2027, expect AI visibility to appear in marketing reports next to rankings and traffic. What to do: set up a fixed prompt set now so you have a baseline. See [our 90-day plan](https://snmrush.com/blog/ai-search-visibility-90-day-plan/).
+
+## 2. Users push back on bad AI summaries
+
+Searches for ways to remove AI Overviews spiked, especially in Singapore. Engines will be under pressure to cite better sources. What to do: publish the accurate, specific answer in your category. See [what to do when people switch off AI Overviews](https://snmrush.com/blog/when-people-switch-off-ai-overviews/).
+
+## 3. Reasoning and research modes reshape considered purchases
+
+Interest in reasoning models keeps rising. For high-value decisions, buyers will use research modes that read many sources. What to do: answer every part of a buyer's question with checkable facts. See [how reasoning models choose sources](https://snmrush.com/blog/how-reasoning-models-choose-sources/).
+
+## 4. Originality beats volume
+
+Searches for humanising AI content and for detectors show both sides of the generic-content problem. What to do: publish fewer, better pages with first-hand evidence. See [humanising AI content](https://snmrush.com/blog/editing-ai-content-for-search/).
+
+## 5. Marketplaces and creators become search surfaces
+
+Seller programme searches broke out in Singapore, and influencer platform searches keep growing. What to do: treat listings and creator briefs as search content. See [marketplace search](https://snmrush.com/blog/marketplace-search-optimisation-sea/) and [creator content and AI visibility](https://snmrush.com/blog/creator-content-and-ai-visibility/).
+
+## 6. Trust becomes a search topic
+
+Security and scam terms dominated trending searches in the region. What to do: publish clear security, privacy and AI-use information. See [trust signals in the AI era](https://snmrush.com/blog/trust-signals-ai-answers-repeat/).
+
+> Search is no longer one box. It is every place a buyer asks a question, and every answer that names a brand.
+
+## What stays the same?
+
+Crawlable sites, clear pages, good structured data and links from credible sources still underpin everything. Many AI answers are grounded in search results. The fundamentals are not going away; they are becoming the minimum. Our explainer on [SEO, AEO and GEO](https://snmrush.com/blog/seo-aeo-geo-explained/) shows how the three fit together.
+
+## A 2027 planning checklist
+
+- AI visibility baseline and quarterly target.
+
+- Content plan built from real audience questions.
+
+- Mentions plan for the sources engines cite in your category.
+
+- Marketplace and creator content included in search planning.
+
+- Trust pages reviewed and dated.
+
+For broader marketing trends, our sister brand [Mondays Marketing](https://mondays.marketing/) publishes a weekly view.
+
+## FAQ
+
+- **Is SEO still relevant in 2027?** Yes. Many AI answers are grounded in search results, and crawlable, clear, well-linked pages remain the foundation of visibility everywhere.
+- **What is the biggest search trend for 2027?** The spread of search across AI assistants and summaries, which makes measuring and improving AI visibility a standard part of SEO.
+- **How should we budget for AI search?** Keep core SEO, then add AI visibility measurement, answer-first content and mention-building, funded by cutting low-value content volume.
 
 
 # llms.txt: what it does, what it doesn't, and whether to bother
