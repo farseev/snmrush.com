@@ -17,20 +17,10 @@
 
 ## Key pages
 - [Home](https://snmrush.com/): SNMRush is an SEO, AEO and GEO agency. We get brands ranked in search, cited in AI answers and mentioned where buyers ask questions.
-- [Blog](https://snmrush.com/blog/): twenty articles
+- [Blog](https://snmrush.com/blog/): ten articles
 - [Brand guidelines](https://snmrush.com/brand/)
 
 ## Articles
-- [AI search visibility: a 90-day plan for brands starting from zero](https://snmrush.com/blog/ai-search-visibility-90-day-plan/): Searches for AI search visibility rose more than tenfold this quarter. A practical 90-day plan: baseline, fix the foundations, answer the real questions, earn mentions.
-- [The best SEO tool for AI search: how to choose one that fits](https://snmrush.com/blog/choosing-the-best-seo-tool-for-ai-search/): Searches for the best SEO tool jumped sharply this quarter. How to choose an SEO stack for the AI era: rankings, AI answers, mentions and the work your team will actually do.
-- [People are trying to switch off AI Overviews. What should brands do?](https://snmrush.com/blog/when-people-switch-off-ai-overviews/): Searches for how to get rid of AI Overviews spiked in Singapore. What the frustration tells marketers, who still reads AI answers, and how to stay visible either way.
-- [What is a reasoning model, and how does it choose which brands to cite?](https://snmrush.com/blog/how-reasoning-models-choose-sources/): Searches for what a reasoning model is keep rising. A plain explanation of reasoning models and research modes, and what they mean for content that wants to be cited.
-- [Humanising AI content: what search and AI engines actually reward](https://snmrush.com/blog/editing-ai-content-for-search/): Searches for how to humanise AI content and AI detectors keep climbing. Why passing a detector is the wrong goal, and the edits that make AI-assisted content rank and get cited.
-- [Marketplace search in Southeast Asia: getting found on Shopee, Lazada and TikTok Shop](https://snmrush.com/blog/marketplace-search-optimisation-sea/): Marketplace seller searches are surging in Singapore. How product search works on Southeast Asian marketplaces and how listings, reviews and content earn visibility there and in AI answers.
-- [Influencer content and AI visibility: how creator mentions feed search and AI answers](https://snmrush.com/blog/creator-content-and-ai-visibility/): Searches for influencer marketing platforms and strategy keep growing. How creator content shows up in search and AI answers, and how to brief creators so it helps visibility.
-- [How to use ChatGPT for SEO research without publishing generic content](https://snmrush.com/blog/using-chatgpt-for-seo-research/): Searches for how to use ChatGPT for marketing keep rising. Where AI assistants genuinely help SEO research and planning, where they mislead, and a workflow that keeps the thinking yours.
-- [Trust signals in the AI era: security, privacy and the facts AI answers repeat](https://snmrush.com/blog/trust-signals-ai-answers-repeat/): With hacking and data incidents trending, buyers ask assistants whether brands are safe. The trust signals search and AI engines pick up, and how to publish them honestly.
-- [Search trends for 2027: what changes for SEO, AEO and GEO](https://snmrush.com/blog/search-trends-2027-seo-aeo-geo/): Searches for new trends in digital marketing are climbing into the new year. Six search shifts we expect in 2027, grounded in this quarter's data, and what to do about each.
 - [llms.txt: what it does, what it doesn't, and whether to bother](https://snmrush.com/blog/llms-txt-what-it-does-and-does-not-do/): A practical guide to llms.txt: what the proposed file is, which AI tools read it, how to write one, and why it is no substitute for good content.
 - [Structured data for AI search: the schema that earns its keep](https://snmrush.com/blog/structured-data-for-ai-search/): Which schema.org types help search and AI engines understand your brand, how to implement them honestly, and what structured data cannot do.
 - [Entity building: how to make AI engines know who you are](https://snmrush.com/blog/entity-building-for-brands/): How brands become clear entities for search and AI: consistent facts, official profiles, third-party sources and the questions only you can answer.
